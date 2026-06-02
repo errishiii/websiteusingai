@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Study Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- google font -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- font awesome -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+</head>
+
+<body>
+
+    <!-- navbar -->
+
+    <nav>
+
+        <div class="logo">
+
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            SmartStudy
+
+        </div>
+
+        <ul id="menu">
+
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#contact">Contact</a></li>
+
+        </ul>
+
+        <div class="menu-btn" onclick="toggleMenu()">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </div>
+
+    </nav>
+
+    <!-- hero section -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>
+
+                Learn Future Skills With
+                <span>AI Powered Education</span>
+
+            </h1>
+
+            <p>
+
+                Smart Study Hub helps students learn coding,
+                AI, web development and modern technologies
+                through smart interactive learning.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#courses" class="btn">
+
+                    Explore Courses
+
+                </a>
+
+                <a href="#contact" class="btn btn2">
+
+                    Join Now
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- about -->
+
+    <section class="section" id="about">
+
+        <h4>ABOUT US</h4>
+
+        <h2>Why Choose Smart Study Hub?</h2>
+
+        <p class="section-text">
+
+            Smart Study Hub is an AI-powered online education platform
+            designed to help students improve coding, development,
+            AI skills and problem solving with modern learning methods.
+
+        </p>
+
+    </section>
+
+    <!-- courses -->
+
+    <section class="section courses-section" id="courses">
+
+        <h4>OUR COURSES</h4>
+
+        <h2>Popular Learning Programs</h2>
+
+        <div class="course-grid">
+
+            <div class="course-card">
+
+                <i class="fa-solid fa-code"></i>
+
+                <h3>Web Development</h3>
+
+                <p>
+
+                    Learn HTML, CSS, JavaScript,
+                    React and responsive website design.
+
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <i class="fa-solid fa-robot"></i>
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>
+
+                    Explore AI tools, machine learning
+                    and future technologies.
+
+                </p>
+
+            </div>
+
+            <div class="course-card">
+
+                <i class="fa-solid fa-laptop-code"></i>
+
+                <h3>Programming</h3>
+
+                <p>
+
+                    Improve coding logic and
+                    problem solving skills.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- features -->
+
+    <section class="section feature-section" id="features">
+
+        <h4>FEATURES</h4>
+
+        <h2>What Makes Us Different?</h2>
+
+        <div class="feature-grid">
+
+            <div class="feature-box">
+
+                <i class="fa-solid fa-video"></i>
+
+                <h3>Live Classes</h3>
+
+            </div>
+
+            <div class="feature-box">
+
+                <i class="fa-solid fa-certificate"></i>
+
+                <h3>Certificates</h3>
+
+            </div>
+
+            <div class="feature-box">
+
+                <i class="fa-solid fa-brain"></i>
+
+                <h3>AI Learning</h3>
+
+            </div>
+
+            <div class="feature-box">
+
+                <i class="fa-solid fa-user-graduate"></i>
+
+                <h3>Expert Mentors</h3>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- contact -->
+
+    <section class="section contact-section" id="contact">
+
+        <h4>CONTACT</h4>
+
+        <h2>Get In Touch</h2>
+
+        <form class="contact-form">
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <textarea placeholder="Your Message"></textarea>
+
+            <button type="submit" class="btn">
+
+                Send Message
+
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- footer -->
+
+    <footer>
+
+        <p>
+
+            © 2026 Smart Study Hub | Created by Rishikesh Raj
+
+        </p>
+
+    </footer>
+
+    <!-- javascript -->
+
+    <script>
+
+        function toggleMenu(){
+
+            document.getElementById("menu").classList.toggle("show");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
